@@ -1,0 +1,57 @@
+$primary-color: #F1470A;
+
+.date-selector {
+  background-color: #FFFFFF;
+  padding: 0 24px 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  
+  .selector-title {
+    font-size: 24px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #000000;
+  }
+  
+  .date-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: start;
+    margin-top: 16px;
+    
+    .date-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: calc(25% - 14px);
+      margin-bottom: 16px;
+      position: relative;
+      background-color: #E7E7E7;
+      border-radius: 10px;
+
+      &.selected {
+        border: 4px solid $primary-color;
+      }
+      
+      .date-range {
+        font-size: 22px;
+        font-weight: 600;
+        color: rgba(0, 0, 0, 0.84);
+        line-height: 2em;
+      }
+      .date-price {
+        font-size: 22px;
+        line-height: 2em;
+        color: $primary-color;
+        margin-bottom: 2px;
+      }
+      
+      .date-day {
+        font-size: 20px;
+        line-height: 2.2em;
+        color: rgba(0, 0, 0, 0.5);
+      }
+    }
+  }
+} 

@@ -1,0 +1,129 @@
+@import '../../styles/variables.scss';
+
+.inventory-item {
+  display: flex;
+  align-items: center;
+  padding: $spacing-lg;
+  background: $bg-color;
+  border-bottom: 1px solid $border-color;
+  transition: background-color 0.2s;
+
+  &.low-stock {
+    background: #fff5f5;
+  }
+
+  .color-block {
+    width: 60px;
+    height: 60px;
+    border-radius: $border-radius-sm;
+    margin-right: $spacing-lg;
+    border: 1px solid $border-color;
+    cursor: pointer;
+  }
+
+  .item-info {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .color-code-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: $spacing-xs;
+  }
+
+  .color-code {
+    font-size: $font-size-md;
+    font-weight: bold;
+    color: $text-color;
+    margin-right: $spacing-sm;
+  }
+
+  .low-stock-tag {
+    background: $primary-color;
+    padding: 2px $spacing-sm;
+    border-radius: 4px;
+
+    .tag-text {
+      font-size: $font-size-xs;
+      color: $text-color-light;
+    }
+  }
+
+  .color-name {
+    font-size: $font-size-sm;
+    color: $text-color-secondary;
+    margin-bottom: $spacing-xs;
+  }
+
+  .amount-row {
+    display: flex;
+    align-items: baseline;
+  }
+
+  .amount {
+    font-size: $font-size-lg;
+    font-weight: bold;
+    color: $text-color;
+    margin-right: $spacing-xs;
+
+    &.low {
+      color: $primary-color;
+    }
+  }
+
+  .unit {
+    font-size: $font-size-sm;
+    color: $text-color-secondary;
+    margin-right: $spacing-md;
+  }
+
+  .threshold {
+    font-size: $font-size-xs;
+    color: $text-color-secondary;
+  }
+
+  .edit-row {
+    display: flex;
+    align-items: center;
+  }
+
+  .amount-input {
+    width: 120px;
+    padding: $spacing-sm;
+    border: 1px solid $border-color;
+    border-radius: $border-radius-sm;
+    font-size: $font-size-md;
+    margin-right: $spacing-xs;
+  }
+
+  .edit-buttons {
+    display: flex;
+    gap: $spacing-sm;
+  }
+
+  .edit-btn {
+    padding: $spacing-xs $spacing-md;
+    border-radius: $border-radius-sm;
+    font-size: $font-size-sm;
+    cursor: pointer;
+
+    &.save {
+      background: $primary-color;
+      color: $text-color-light;
+    }
+
+    &.cancel {
+      background: $border-color;
+      color: $text-color;
+    }
+  }
+
+  .action-btn {
+    padding: $spacing-sm $spacing-lg;
+    color: $primary-color;
+    font-size: $font-size-sm;
+    cursor: pointer;
+  }
+}
+

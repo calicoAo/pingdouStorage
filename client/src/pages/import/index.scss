@@ -1,0 +1,116 @@
+@import '../../styles/variables.scss';
+
+.import-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: $frame-color;
+}
+
+.header {
+  padding: $spacing-lg;
+  background: $bg-color;
+  border-bottom: 1px solid $border-color;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  .back-btn {
+    padding: 0 $spacing-md;
+    font-size: $font-size-lg;
+    color: $primary-color;
+  }
+
+  .title {
+    font-size: $font-size-lg;
+    font-weight: bold;
+    color: $text-color;
+    text-align: center;
+    flex: 1;
+  }
+}
+
+.content {
+  flex: 1;
+  padding: $spacing-lg;
+}
+
+.section {
+  margin-bottom: $spacing-xl;
+
+  .section-title {
+    display: block;
+    font-size: $font-size-md;
+    font-weight: bold;
+    color: $text-color;
+    margin-bottom: $spacing-md;
+  }
+
+  .section-desc {
+    display: block;
+    font-size: $font-size-sm;
+    color: $text-color-secondary;
+    line-height: 1.6;
+    margin-bottom: $spacing-sm;
+  }
+}
+
+.input-section {
+  margin-bottom: $spacing-xl;
+
+  .textarea {
+    width: 100%;
+    min-height: 300px;
+    padding: $spacing-lg;
+    background: $bg-color;
+    border: 1px solid $border-color;
+    border-radius: $border-radius-sm;
+    font-size: $font-size-md;
+    line-height: 1.6;
+  }
+}
+
+.tips {
+  padding: $spacing-lg;
+  background: $bg-color;
+  border-radius: $border-radius-sm;
+  border-left: 4px solid $primary-color;
+
+  .tips-title {
+    display: block;
+    font-size: $font-size-md;
+    font-weight: bold;
+    color: $text-color;
+    margin-bottom: $spacing-md;
+  }
+
+  .tips-text {
+    display: block;
+    font-size: $font-size-sm;
+    color: $text-color-secondary;
+    line-height: 1.8;
+    margin-bottom: $spacing-xs;
+  }
+}
+
+.footer {
+  padding: $spacing-lg;
+  background: $bg-color;
+  border-top: 1px solid $border-color;
+}
+
+.import-btn {
+  width: 100%;
+  background: $primary-color;
+  color: $text-color-light;
+  border-radius: $border-radius-sm;
+  padding: $spacing-lg;
+  font-size: $font-size-md;
+  border: none;
+
+  &:disabled {
+    background: $border-color;
+    color: $text-color-secondary;
+  }
+}
+

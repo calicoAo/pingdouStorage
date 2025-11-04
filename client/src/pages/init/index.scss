@@ -1,0 +1,44 @@
+@import '../../styles/variables.scss';
+
+.init-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: $frame-color;
+}
+
+.header {
+  padding: $spacing-lg;
+  background: $bg-color;
+  border-bottom: 1px solid $border-color;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  .back-btn {
+    padding: 0 $spacing-md;
+    font-size: $font-size-lg;
+    color: $primary-color;
+  }
+
+  .title { font-size: $font-size-lg; font-weight: bold; color: $text-color; }
+  .subtitle { margin-left: auto; font-size: $font-size-xs; color: $text-color-secondary; }
+}
+
+.content { flex: 1; }
+
+.series { padding: $spacing-md $spacing-sm; }
+
+.series-title {
+  display: block;
+  padding: 0 $spacing-md;
+  margin: $spacing-sm 0;
+  font-size: $font-size-md;
+  color: $text-color;
+  font-weight: bold;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+}

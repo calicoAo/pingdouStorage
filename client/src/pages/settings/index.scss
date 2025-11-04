@@ -1,0 +1,176 @@
+@import '../../styles/variables.scss';
+
+.settings-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: $frame-color;
+}
+
+.header {
+  padding: $spacing-lg;
+  background: $bg-color;
+  border-bottom: 1px solid $border-color;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  .back-btn {
+    padding: 0 $spacing-md;
+    font-size: $font-size-lg;
+    color: $primary-color;
+  }
+
+  .title {
+    font-size: $font-size-lg;
+    font-weight: bold;
+    color: $text-color;
+    text-align: center;
+    flex: 1;
+  }
+}
+
+.content {
+  flex: 1;
+  padding: $spacing-lg;
+}
+
+.section {
+  margin-bottom: $spacing-xl;
+  padding: $spacing-lg;
+  background: $bg-color;
+  border-radius: $border-radius-sm;
+
+  .section-title {
+    display: block;
+    font-size: $font-size-md;
+    font-weight: bold;
+    color: $text-color;
+    margin-bottom: $spacing-md;
+  }
+
+  .section-desc {
+    display: block;
+    font-size: $font-size-sm;
+    color: $text-color-secondary;
+    line-height: 1.6;
+    margin-bottom: $spacing-lg;
+  }
+}
+
+.threshold-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  .threshold-value {
+    font-size: $font-size-lg;
+    font-weight: bold;
+    color: $primary-color;
+  }
+}
+
+.edit-row {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+
+  .threshold-input {
+    flex: 1;
+    padding: $spacing-md;
+    border: 1px solid $border-color;
+    border-radius: $border-radius-sm;
+    font-size: $font-size-md;
+  }
+
+  .unit {
+    font-size: $font-size-md;
+    color: $text-color;
+  }
+
+  .edit-buttons {
+    display: flex;
+    gap: $spacing-sm;
+  }
+}
+
+.export-info {
+  padding: $spacing-md;
+  background: $frame-color;
+  border-radius: $border-radius-sm;
+  margin-bottom: $spacing-lg;
+
+  .export-text {
+    font-size: $font-size-sm;
+    color: $text-color;
+  }
+}
+
+.export-btn {
+  width: 100%;
+  margin-top: $spacing-md;
+}
+
+.btn {
+  padding: $spacing-md $spacing-lg;
+  border-radius: $border-radius-sm;
+  font-size: $font-size-md;
+  border: none;
+
+  &.btn-primary {
+    background: $primary-color;
+    color: $text-color-light;
+  }
+
+  &.btn-secondary {
+    background: $border-color;
+    color: $text-color;
+  }
+
+  &:disabled {
+    background: $border-color;
+    color: $text-color-secondary;
+    opacity: 0.6;
+  }
+}
+
+.low-stock-list {
+  margin-top: $spacing-lg;
+}
+
+.low-stock-item {
+  display: flex;
+  align-items: center;
+  padding: $spacing-md;
+  background: $frame-color;
+  border-radius: $border-radius-sm;
+  margin-bottom: $spacing-sm;
+  gap: $spacing-md;
+
+  .color-code {
+    font-size: $font-size-md;
+    font-weight: bold;
+    color: $text-color;
+    min-width: 60px;
+  }
+
+  .color-amount {
+    font-size: $font-size-md;
+    color: $primary-color;
+    min-width: 80px;
+  }
+
+  .color-threshold {
+    font-size: $font-size-sm;
+    color: $text-color-secondary;
+  }
+}
+
+.more-text {
+  display: block;
+  text-align: center;
+  font-size: $font-size-sm;
+  color: $text-color-secondary;
+  margin-top: $spacing-md;
+}
+

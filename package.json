@@ -1,0 +1,23 @@
+{
+  "name": "pingdou-storage",
+  "version": "1.0.0",
+  "description": "拼豆库存管理小程序",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:client": "cd client && npm run dev:weapp",
+    "dev:server": "cd server && npm run dev",
+    "build:client": "cd client && npm run build:weapp"
+  },
+  "keywords": [
+    "taro",
+    "wechat",
+    "miniprogram",
+    "inventory"
+  ],
+  "author": "",
+  "license": "MIT"
+}

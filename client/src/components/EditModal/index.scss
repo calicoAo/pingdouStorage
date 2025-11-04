@@ -1,0 +1,122 @@
+@import '../../styles/variables.scss';
+
+.edit-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.edit-modal-content {
+  width: 100%;
+  max-height: 80vh;
+  background: $bg-color;
+  border-radius: $border-radius-sm $border-radius-sm 0 0;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $spacing-lg;
+  border-bottom: 1px solid $border-color;
+
+  .modal-title {
+    font-size: $font-size-lg;
+    font-weight: bold;
+    color: $text-color;
+  }
+
+  .close-btn {
+    font-size: $font-size-lg;
+    color: $text-color-secondary;
+    padding: $spacing-xs;
+  }
+}
+
+.modal-body {
+  padding: $spacing-lg;
+
+  .color-preview {
+    width: 80px;
+    height: 80px;
+    border-radius: $border-radius-sm;
+    border: 2px solid $border-color;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto $spacing-xl;
+  }
+
+  .color-code {
+    font-size: $font-size-lg;
+    font-weight: bold;
+    color: #000;
+    text-shadow: 0 0 4px rgba(255,255,255,0.8);
+  }
+
+  .input-group {
+    .label {
+      display: block;
+      font-size: $font-size-md;
+      color: $text-color;
+      margin-bottom: $spacing-md;
+    }
+
+    .amount-input {
+      width: 100%;
+      padding: $spacing-lg;
+      border: 1px solid $border-color;
+      border-radius: $border-radius-sm;
+      font-size: $font-size-lg;
+      background: $frame-color;
+    }
+  }
+}
+
+.modal-footer {
+  display: flex;
+  gap: $spacing-md;
+  padding: $spacing-lg;
+  border-top: 1px solid $border-color;
+
+  .btn {
+    flex: 1;
+    height: 44px;
+    padding: 0;
+    border-radius: $border-radius-sm;
+    font-size: $font-size-md;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &.btn-cancel {
+      background: $border-color;
+      color: $text-color;
+    }
+
+    &.btn-save {
+      background: #f9a9c2;
+      color: #fff;
+      margin-top: 0;
+    }
+  }
+}
+
